@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chibi Desktop</title>
+<style>
+  body {
+    margin: 0;
+    background: transparent;
+    overflow: hidden;
+
+    /* CENTRAGE HORIZONTAL + COLLÉ EN BAS */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+  }
+
+  #character {
+    width: 150px;
+    height: auto;
+    pointer-events: auto;
+    image-rendering: pixelated; /* optionnel, joli pour sprites */
+  }
+  #character-panel {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+}
+
+#character-panel button {
+  font-size: 12px;
+  padding: 4px 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: rgba(0,0,0,0.6);
+  color: white;
+}
+
+#character-panel button:hover {
+  background: rgba(255,255,255,0.2);
+}
+</style>
+
+</head>
+<body>
+  <img id="character" src="">
+  
+  <script>
+    console.log("INLINE SCRIPT EXECUTED");
+    
+  </script>
+
+  <script src="./renderer.js"></script>
+</body>
+
+</html>

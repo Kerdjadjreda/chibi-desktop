@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chibi Panel</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+
+  <div id="panel">
+  <div id="panel-header">
+  <div class="header-left"></div>
+
+  <div class="header-title">Chibi Panel</div>
+
+  <div class="window-controls">
+    <button id="btn-minimize">_</button>
+    <button id="btn-close">✕</button>
+  </div>
+</div>
+
+
+  <div id="panel-content">
+    <h2>Choisis un personnage</h2>
+
+    <div id="character-grid" class="collapsed">
+      <button data-char="alastor">AlASTOR</button>
+      <button data-char="vox">VOX</button>
+      <button data-char="link">LINK</button>
+      <button data-char="hornet">HORNET</button>
+    </div>
+
+    <button id="toggle-more">Voir plus</button>
+  </div>
+</div>
+
+
+  <script src="renderer-panel.js"></script>
+</body>
+</html>
